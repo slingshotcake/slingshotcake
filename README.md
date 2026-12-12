@@ -7,5 +7,5 @@
 <p align=center>⠀   ${\textsf{\color{#6e82b7}𖾕𖾝𖽙𖾟 🏳️‍⚧️  he ⋮ him}}$　　 　  
 <p align=center>    
 <p align=center>⠀　　 ${\textsf{\color{#f7e8d8}ᛝ}}$　　 ${\textsf{\color{#f492a5}13-15}}$ ${\textsf{\color{#6e82b7}𓏵}}$   ${\textsf{\color{#95daf8}18+ iwcuf}}$　 ${\textsf{\color{#f7e8d8}₊  ◞}}$
-<p align=center>　    ${\textsf{\color{#f7e8d8}˙　　˳　　⁺}}$  　${\textsf{\color{#f492a5}feel free to int!! :3}}$
+<p align=center>　    ${\textsf{\color{#f7e8d8}˙　　˳　　⁺}}$　　 ${\textsf{\color{#f492a5}feel free to int!! :3}}$
 <p align=center>  <img width="180" height="120" alt="Screenshot (129)" src="https://github.com/user-attachments/assets/264652ef-1071-40b9-aff7-f6cf6c6a8d42" />
