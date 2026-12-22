@@ -9,4 +9,4 @@
 <p align=center>    
 <p align=center>⠀　　 ${\textsf{\color{#d1e0ff}ᛝ}}$　　 ${\textsf{\color{#a5c8ef}13-15}}$ ${\textsf{\color{#d1e0ff}𓏵}}$   ${\textsf{\color{#4b79dd}18+ iwcuf}}$　 ${\textsf{\color{#d1e0ff}₊  ◞}}$
 <p align=center>　    ${\textsf{\color{#d1e0ff}˙　　˳　　⁺}}$　　 ${\textsf{\color{#a5c8ef}feel free to int!! :3}}$
-<p align=center>  <img width="480" height="480" alt="PHimxEeva0C7Swq" src="https://github.com/user-attachments/assets/d4c54271-d630-41c0-afbf-1bac8456b1d6" />
+<p align=center>  <img width="380" height="200" alt="PHimxEeva0C7Swq" src="https://github.com/user-attachments/assets/d4c54271-d630-41c0-afbf-1bac8456b1d6" />
