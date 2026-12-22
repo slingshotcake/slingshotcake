@@ -2,7 +2,7 @@
 <p align=center> ${\textsf{\color{#676767}          }}$
 
   <img width="1859" height="1913" alt="Untitled153_20261222002659" src="https://github.com/user-attachments/assets/1f96a6c3-b13b-4ddc-aaca-e14f8bd00411" />
-  <p align=center>  <a href="https://hits.sh/github.com/sylveonprances/"><img alt="Hits" src="https://hits.sh/github.com/sylveonprances.svg?style=flat-square&label=PWNS!!&color=6195f4&labelColor=e0e0e0"/></a>
+  <p align=center>  <a href="https://hits.sh/github.com/slingshotcake/"><img alt="Hits" src="https://hits.sh/github.com/slingshotcake.svg?style=flat-square&label=PWNS%20!!&extraCount=408&color=6195f4&labelColor=e0e0e0"/></a>
 <p align=center> ${\textsf{\color{#d1e0ff}⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔}}$
 <p align=center> ${\textsf{\color{#a5c8ef}hello!!}}$ ${\textsf{\color{#d1e0ff}⸝⸝}}$ ${\textsf{\color{#4b79dd}Im cool trust}}$
 <p align=center>⠀   ${\textsf{\color{#6e82b7}𖾕𖾝𖽙𖾟 🏳️‍⚧️  he ⋮ him}}$　　 　  
