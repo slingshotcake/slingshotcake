@@ -1,8 +1,8 @@
 
 <p align=center> ${\textsf{\color{#676767}          }}$
 
-  <img width="976" height="600" alt="Untitled130_20261212015537" src="https://github.com/user-attachments/assets/ecdc5118-ee9f-4e87-8a2c-c80a14081139" />
-  <p align=center>  <a href="https://hits.sh/github.com/codynyaa/"><img alt="Hits" src="https://hits.sh/github.com/codynyaa.svg?label=eevees&color=f997ba&labelColor=ffffff"/></a>
+  <img width="1859" height="1913" alt="Untitled153_20261222002659" src="https://github.com/user-attachments/assets/1f96a6c3-b13b-4ddc-aaca-e14f8bd00411" />
+  <p align=center>  <a href="https://hits.sh/github.com/sylveonprances/"><img alt="Hits" src="https://hits.sh/github.com/sylveonprances.svg?style=flat-square&label=PWNS!!&color=6195f4&labelColor=e0e0e0"/></a>
 <p align=center> ${\textsf{\color{#6e82b7}⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔}}$
 <p align=center> ${\textsf{\color{#f492a5}hello!!}}$ ${\textsf{\color{#f7e8d8}⸝⸝}}$ ${\textsf{\color{#95daf8}Im cool trust}}$
 <p align=center>⠀   ${\textsf{\color{#6e82b7}𖾕𖾝𖽙𖾟 🏳️‍⚧️  he ⋮ him}}$　　 　  
