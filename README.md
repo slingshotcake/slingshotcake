@@ -8,5 +8,5 @@
 <p align=center>⠀   ${\textsf{\color{#6e82b7}𖾕𖾝𖽙𖾟 🏳️‍⚧️  he ⋮ him}}$　　 　  
 <p align=center>    
 <p align=center>⠀　　 ${\textsf{\color{#d1e0ff}ᛝ}}$　　 ${\textsf{\color{#a5c8ef}13-15}}$ ${\textsf{\color{#d1e0ff}𓏵}}$   ${\textsf{\color{#4b79dd}18+ iwcuf}}$　 ${\textsf{\color{#d1e0ff}₊  ◞}}$
-<p align=center>　    ${\textsf{\color{#d1e0ff}˙　　˳　　⁺}}$　　 ${\textsf{\color{#a5c8ef}feel free to int and c+h!! ^^}}$
+<p align=center>　    ${\textsf{\color{#d1e0ff}˙　　˳　　⁺}}$　　 ${\textsf{\color{#a5c8ef}feel free to int and c+h!! :D}}$
 <p align=center>  <img width="380" height="200" alt="PHimxEeva0C7Swq" src="https://github.com/user-attachments/assets/d4c54271-d630-41c0-afbf-1bac8456b1d6" />
