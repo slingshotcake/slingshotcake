@@ -12,4 +12,5 @@
 <p align=center>    
 <p align=center>⠀　　 ${\textsf{\color{#656b72}ᛝ}}$　　 ${\textsf{\color{#0c2c8b}13-15}}$ ${\textsf{\color{#04091e}⩋⩋}}$   ${\textsf{\color{#0c2c8b}18+ iwcuf}}$　 ${\textsf{\color{#656b72}₊  ◞}}$
 <p align=center>　    ${\textsf{\color{#656b72}˙　　˳　　⁺}}$　　 ${\textsf{\color{#04091e}feel free to int and c+h}}$
+  <p align=center>　    ${\textsf{\color{#04091e}this is made for light mode im so fucking sorry dark mode users}}$
 <p align=center>  <img width="380" height="200" alt="temp_image_EA519B82-3DE8-4987-9B4E-32B010CED183" src="https://github.com/user-attachments/assets/516a727d-6834-4cf6-b10e-a74dfd9826a7" />
